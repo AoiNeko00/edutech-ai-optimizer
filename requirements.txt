@@ -1,0 +1,16 @@
+# 데이터 분석
+pandas
+numpy
+
+# 시각화
+matplotlib
+seaborn
+
+# 토큰 카운팅
+tiktoken
+
+# Excel 데이터 로딩
+openpyxl
+
+# 테스트
+pytest

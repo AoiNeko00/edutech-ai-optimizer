@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.env
+*.egg-info/
+
+# OS
+.DS_Store
+
+# AI 어시스턴트 설정
+.claude/
+.gemini/
+
+# Playwright MCP
+.playwright-mcp/
+
+# 비공개: 개인 메모 (기업·개인 정보 포함)
+docs/final_interview_prep.md
+docs/interview_scenarios.md
+docs/ad_deep_analysis.md
+docs/ad_video_analysis.md
+docs/quick_win_ai_scenarios.md
+docs/research_notes.md
+docs/session_full_history.md
+
+# 비공개: 원본 데이터 (저작권 보호)
+data/data_origin.zip
+docs/문제1_LLM_컨텐츠생성/quest_01.md
+
+# 비공개: 원본 제출물 및 분석 메모
+*_과제수행.zip
+문제점.md
+docs/problem_analysis.md
+
+# 비공개: 프로젝트 메모 (포트폴리오 전환 기록)
+PORTFOLIO_NOTES.md
